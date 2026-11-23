@@ -16,3 +16,4 @@ This repository currently contains the following:
 |------|-------------|
 | [`supplementary_material.pdf`](supplementary_material.pdf) | Supplementary material for the paper |
 | [`additional_case_studies.pdf`](additional_case_studies.pdf) | Additional case studies |
+| [`lit_review/`](lit_review/) | List of papers included in the literature review (Section 2.3 of the paper) |
